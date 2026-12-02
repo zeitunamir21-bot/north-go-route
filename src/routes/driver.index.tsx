@@ -15,7 +15,16 @@ import { formatDateTime, formatKES } from "@/lib/format";
 import { DriverDocuments } from "@/components/DriverDocuments";
 
 export const Route = createFileRoute("/driver/")({
-  head: () => ({ meta: [{ title: "Driver dashboard — NorthGo" }] }),
+  head: () => ({
+    meta: [
+      { title: "NorthGo Driver Dashboard — Trips and Applications" },
+      { name: "description", content: "Manage your NorthGo driver profile, registration documents, vehicle details and scheduled trips." },
+      { property: "og:title", content: "NorthGo Driver Dashboard" },
+      { property: "og:description", content: "Manage driver details, trip schedules and passenger bookings on NorthGo." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: DriverPage,
 });
 

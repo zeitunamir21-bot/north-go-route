@@ -10,7 +10,16 @@ import { toast } from "sonner";
 import { Loader2 } from "lucide-react";
 
 export const Route = createFileRoute("/driver/login")({
-  head: () => ({ meta: [{ title: "Driver sign in — NorthGo" }] }),
+  head: () => ({
+    meta: [
+      { title: "NorthGo Driver Sign In — Manage Your Trips" },
+      { name: "description", content: "Sign in to the NorthGo driver area to manage scheduled trips and passenger bookings." },
+      { property: "og:title", content: "NorthGo Driver Sign In" },
+      { property: "og:description", content: "Access your NorthGo driver dashboard and trip tools." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: DriverLogin,
 });
 

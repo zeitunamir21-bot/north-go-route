@@ -47,8 +47,8 @@ function AboutPage() {
           {[
             { icon: Heart, title: "Our mission", body: "Make intercity travel safe, fair, and effortless for every Kenyan family." },
             { icon: Compass, title: "Our route", body: "We focus on the 285 km A2 highway between Isiolo and Nairobi — and we do it well." },
-            { icon: ShieldCheck, title: "Our standard", body: "Every driver is approved, every vehicle is named, every passenger leaves a review." },
-            { icon: Users, title: "Our community", body: "Thousands of travelers, drivers, and families that depend on us each month." },
+            { icon: ShieldCheck, title: "Our standard", body: "Drivers and vehicles are checked before trips are listed. Trip details are shown before you reserve." },
+            { icon: Users, title: "Our community", body: "We help travellers, drivers, and families plan journeys along the Isiolo–Nairobi corridor." },
           ].map(({ icon: Icon, title, body }) => (
             <div key={title} className="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
               <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent text-primary">
@@ -73,7 +73,7 @@ function AboutPage() {
           {[
             { title: "Daily scheduled seats", body: "Morning and evening departures in both directions, with live seat availability on every listing." },
             { title: "Group and charter trips", body: "Book several seats together, or arrange a full-vehicle trip by calling the driver directly from the listing." },
-            { title: "Verified drivers", body: "Every driver is reviewed and approved before their trips go live. Vehicle name, plate number and passenger ratings are shown publicly." },
+            { title: "Verified drivers", body: "Every driver and vehicle is checked before trips go live. Vehicle name and plate number are shown before booking." },
             { title: "Support after booking", body: "Contact us about bookings, lost items, payments, or to report driver misconduct — we follow up on every report." },
           ].map((s) => (
             <div key={s.title} className="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">

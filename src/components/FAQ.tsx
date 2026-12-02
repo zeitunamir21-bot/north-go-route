@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "Are NorthGo drivers verified?",
-    a: "Every driver on NorthGo is approved by our admin team. You can view a driver's profile, vehicle, plate number, and passenger reviews before you book.",
+    a: "Every driver on NorthGo is approved by our admin team. You can view a driver's profile, vehicle, and plate number before you book.",
   },
   {
     q: "Do you offer 7-seater Sienta booking for groups?",

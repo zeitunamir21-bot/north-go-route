@@ -10,7 +10,16 @@ import { toast } from "sonner";
 import { Loader2, KeyRound } from "lucide-react";
 
 export const Route = createFileRoute("/forgot-password")({
-  head: () => ({ meta: [{ title: "Forgot password — NorthGo" }] }),
+  head: () => ({
+    meta: [
+      { title: "Recover Your NorthGo Account — Email Code" },
+      { name: "description", content: "Request a secure email code to regain access to your NorthGo passenger or driver account." },
+      { property: "og:title", content: "Recover Your NorthGo Account" },
+      { property: "og:description", content: "Request a secure code by email to reset your NorthGo account password." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: ForgotPassword,
 });
 

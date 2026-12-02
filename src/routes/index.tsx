@@ -2,7 +2,7 @@ import { SITE_URL } from "@/lib/site";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect } from "react";
-import { ArrowRight, Check, ShieldCheck, Wallet } from "lucide-react";
+import { ArrowRight, Check, ShieldCheck, Tag, Wallet } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Header } from "@/components/Header";
@@ -10,7 +10,6 @@ import { Footer } from "@/components/Footer";
 import { TripCard } from "@/components/TripCard";
 import { RecentAndPopular } from "@/components/RecentAndPopular";
 import { BottomNav } from "@/components/BottomNav";
-import { StickyBookCTA } from "@/components/StickyBookCTA";
 import { PromoBanner } from "@/components/PromoBanner";
 import { DownloadApkButton } from "@/components/DownloadApkButton";
 import { RouteFlow } from "@/components/RouteFlow";
@@ -91,7 +90,7 @@ function Home() {
   }, [qc]);
 
   return (
-    <div className="min-h-screen bg-background pb-32 md:pb-0">
+    <div className="min-h-screen bg-background pb-24 md:pb-0">
       <PromoBanner />
       <Header />
 
@@ -112,10 +111,11 @@ function Home() {
             <DownloadApkButton variant="compact" className="h-12 justify-center rounded-lg px-4 text-sm" />
           </div>
 
-          <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 border-t border-border pt-3 text-xs font-medium text-muted-foreground">
+        <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 border-t border-border pt-3 text-xs font-medium text-muted-foreground">
             <span className="inline-flex items-center gap-1.5"><ShieldCheck className="h-3.5 w-3.5 text-primary" /> Verified drivers</span>
             <span className="inline-flex items-center gap-1.5"><Check className="h-3.5 w-3.5 text-primary" /> Live seat availability</span>
-            <span className="inline-flex items-center gap-1.5"><Wallet className="h-3.5 w-3.5 text-primary" /> Cash or M-Pesa on board</span>
+            <span className="inline-flex items-center gap-1.5"><Tag className="h-3.5 w-3.5 text-primary" /> Favourable fares</span>
+            <span className="inline-flex items-center gap-1.5"><Wallet className="h-3.5 w-3.5 text-primary" /> Pay on board</span>
           </div>
         </section>
 
@@ -150,7 +150,6 @@ function Home() {
       </main>
 
       <Footer />
-      <StickyBookCTA />
       <BottomNav />
     </div>
   );

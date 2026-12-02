@@ -28,7 +28,16 @@ type TripDriverProfile = {
 };
 
 export const Route = createFileRoute("/book/$tripId")({
-  head: () => ({ meta: [{ title: "Reserve your seat — NorthGo" }] }),
+  head: () => ({
+    meta: [
+      { title: "Reserve a Seat — NorthGo Isiolo ⇄ Nairobi" },
+      { name: "description", content: "Choose seats, enter your passenger details and reserve a NorthGo trip. Pay on board in cash or M-Pesa." },
+      { property: "og:title", content: "Reserve a NorthGo Seat" },
+      { property: "og:description", content: "Select your seats and confirm your NorthGo trip reservation." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: BookPage,
 });
 
@@ -239,7 +248,7 @@ function BookPage() {
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      <div className="mx-auto max-w-5xl px-4 py-10">
+      <div className="mx-auto max-w-5xl px-4 py-5 sm:py-8">
         <Link
           to="/trips"
           className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
@@ -247,16 +256,16 @@ function BookPage() {
           <ArrowLeft className="h-4 w-4" /> Back to trips
         </Link>
 
-        <h1 className="mt-4 font-display text-4xl font-bold tracking-tight">Reserve your seat</h1>
+        <h1 className="mt-3 font-display text-2xl font-bold tracking-tight sm:text-3xl">Reserve your seat</h1>
         <p className="mt-1 text-muted-foreground">Pick your seats, fill your details, pay on board.</p>
 
         {isLoading || !trip ? (
           <div className="mt-10 text-muted-foreground">Loading trip…</div>
         ) : (
-          <div className="mt-8 grid gap-8 lg:grid-cols-[1fr,1.3fr]">
+          <div className="mt-5 grid gap-4 sm:gap-6 lg:grid-cols-[1fr,1.3fr]">
             {/* LEFT: trip summary + live availability */}
             <aside className="h-fit space-y-5">
-              <div className="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
+              <div className="rounded-2xl border border-border bg-card p-4 shadow-[var(--shadow-card)] sm:p-6">
                 <div className="flex items-start justify-between gap-3">
                   <h2 className="font-display text-xl font-bold">{trip.route}</h2>
                   <Badge
@@ -293,7 +302,7 @@ function BookPage() {
 
               {/* DRIVER PROFILE */}
               {driverProfile && (
-                <div className="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
+                <div className="rounded-2xl border border-border bg-card p-4 shadow-[var(--shadow-card)] sm:p-6">
                   <div className="mb-4 flex items-center justify-between">
                     <h3 className="font-display text-base font-bold">Your driver</h3>
                     <Link
@@ -359,7 +368,7 @@ function BookPage() {
             {/* RIGHT: form */}
             <form
               onSubmit={onSubmit}
-              className="space-y-4 rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]"
+              className="space-y-4 rounded-2xl border border-border bg-card p-4 shadow-[var(--shadow-card)] sm:p-6"
             >
               <div>
                 <Label htmlFor="name">Full name</Label>

@@ -10,7 +10,16 @@ import { toast } from "sonner";
 import { Loader2 } from "lucide-react";
 
 export const Route = createFileRoute("/admin/login")({
-  head: () => ({ meta: [{ title: "Admin login — NorthGo" }] }),
+  head: () => ({
+    meta: [
+      { title: "NorthGo Administrator Sign In" },
+      { name: "description", content: "Sign in to the NorthGo administrator area to manage trips and driver applications." },
+      { property: "og:title", content: "NorthGo Administrator Sign In" },
+      { property: "og:description", content: "Administrator access to NorthGo trip and application management." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: LoginPage,
 });
 

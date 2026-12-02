@@ -18,6 +18,10 @@ export const Route = createFileRoute("/auth")({
         content:
           "Create a NorthGo account to track, cancel, or rebook your Isiolo ⇄ Nairobi trips. Free, secure passenger access.",
       },
+      { property: "og:title", content: "Sign in or Create an Account — NorthGo" },
+      { property: "og:description", content: "Access your NorthGo bookings and manage passenger or driver account details." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: AuthPage,

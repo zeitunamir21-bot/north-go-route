@@ -11,7 +11,16 @@ import { formatDateTime, formatKES } from "@/lib/format";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/booking/$bookingId")({
-  head: () => ({ meta: [{ title: "Booking confirmed — NorthGo" }] }),
+  head: () => ({
+    meta: [
+      { title: "NorthGo Booking Confirmation — Your Trip Details" },
+      { name: "description", content: "View your NorthGo seat reservation, trip details and driver contact information." },
+      { property: "og:title", content: "NorthGo Booking Confirmation" },
+      { property: "og:description", content: "Your reserved NorthGo trip details and driver contact information." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: ConfirmationPage,
 });
 
@@ -88,11 +97,11 @@ function ConfirmationPage() {
     <div className="min-h-screen bg-background">
       <Header />
       <div className="mx-auto max-w-2xl px-4 py-12">
-        <div className="rounded-2xl border border-border bg-card p-8 text-center shadow-[var(--shadow-card)]">
+        <div className="rounded-2xl border border-border bg-card p-6 text-center shadow-[var(--shadow-card)] sm:p-8">
           <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-success/15">
             <CheckCircle2 className="h-8 w-8 text-success" />
           </div>
-          <h1 className="mt-4 font-display text-3xl font-bold tracking-tight">Booking confirmed</h1>
+          <h1 className="mt-4 font-display text-2xl font-bold tracking-tight sm:text-3xl">Booking confirmed</h1>
           <p className="mt-2 text-muted-foreground">
             Hi {booking.customer_name.split(" ")[0]}, your seat is reserved. The driver will contact
             you shortly.
@@ -165,9 +174,9 @@ function ConfirmationPage() {
           </div>
         )}
 
-        <div className="mt-6 rounded-2xl border border-border bg-secondary p-6 text-secondary-foreground shadow-[var(--shadow-card)]">
+        <div className="mt-6 rounded-2xl border border-border bg-card p-5 shadow-[var(--shadow-card)] sm:p-6">
           <h3 className="font-display text-lg font-bold">Contact your driver</h3>
-          <p className="mt-1 text-sm text-secondary-foreground/75">
+          <p className="mt-1 text-sm text-muted-foreground">
             {trip.driver_name} · {trip.driver_phone}
           </p>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -180,7 +189,7 @@ function ConfirmationPage() {
               asChild
               size="lg"
               variant="outline"
-              className="rounded-xl border-white/20 bg-white/10 text-white hover:bg-white/20 hover:text-white"
+              className="rounded-xl"
             >
               <a
                 href={`https://wa.me/${wa}?text=${encodeURIComponent(
@@ -295,7 +304,7 @@ function ShareCard({
           href={`https://wa.me/?text=${encodeURIComponent(shareText)}`}
           target="_blank"
           rel="noreferrer"
-          className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#25D366] px-4 text-sm font-semibold text-white transition hover:opacity-90"
+          className="inline-flex h-10 items-center gap-2 rounded-lg bg-primary px-4 text-sm font-semibold text-primary-foreground transition hover:opacity-90"
         >
           <MessageCircle className="h-4 w-4" /> Share on WhatsApp
         </a>

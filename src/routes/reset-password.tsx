@@ -12,7 +12,16 @@ import { Loader2, ShieldCheck } from "lucide-react";
 type Search = { email?: string };
 
 export const Route = createFileRoute("/reset-password")({
-  head: () => ({ meta: [{ title: "Reset password — NorthGo" }] }),
+  head: () => ({
+    meta: [
+      { title: "Choose a New Password — NorthGo" },
+      { name: "description", content: "Enter your NorthGo email verification code and set a new account password." },
+      { property: "og:title", content: "Reset Your NorthGo Password" },
+      { property: "og:description", content: "Verify your email code and choose a new password for NorthGo." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   validateSearch: (s: Record<string, unknown>): Search => ({
     email: typeof s.email === "string" ? s.email : undefined,
   }),

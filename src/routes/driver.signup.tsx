@@ -11,7 +11,16 @@ import { Loader2 } from "lucide-react";
 import { notifyDriverApplication } from "@/lib/notify.functions";
 
 export const Route = createFileRoute("/driver/signup")({
-  head: () => ({ meta: [{ title: "Apply to drive — NorthGo" }] }),
+  head: () => ({
+    meta: [
+      { title: "Apply to Drive with NorthGo — Isiolo ⇄ Nairobi" },
+      { name: "description", content: "Apply to offer private transport trips with NorthGo. Share your driver and vehicle details for review." },
+      { property: "og:title", content: "Apply to Drive with NorthGo" },
+      { property: "og:description", content: "Send your driver application and vehicle details to NorthGo." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: DriverSignup,
 });
 

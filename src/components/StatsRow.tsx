@@ -1,12 +1,11 @@
 import { useQuery } from "@tanstack/react-query";
-import { Users, Route as RouteIcon, ShieldCheck, Star } from "lucide-react";
+import { Users, Route as RouteIcon, ShieldCheck } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 
 type Stats = {
   passengers_served: number;
   completed_trips: number;
   approved_drivers: number;
-  avg_rating: number;
 };
 
 export function StatsRow() {
@@ -23,12 +22,11 @@ export function StatsRow() {
     { icon: Users, label: "Passengers served", value: data?.passengers_served ?? "—" },
     { icon: RouteIcon, label: "Trips completed", value: data?.completed_trips ?? "—" },
     { icon: ShieldCheck, label: "Verified drivers", value: data?.approved_drivers ?? "—" },
-    { icon: Star, label: "Average rating", value: data?.avg_rating ? `${data.avg_rating}★` : "—" },
   ];
 
   return (
     <section className="mx-auto max-w-6xl px-4 py-12">
-      <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-5">
+      <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5">
         {items.map(({ icon: Icon, label, value }) => (
           <div
             key={label}

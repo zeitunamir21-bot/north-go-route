@@ -13,6 +13,10 @@ export const Route = createFileRoute("/history")({
     meta: [
       { title: "Trip History — NorthGo" },
       { name: "description", content: "Browse past Isiolo ⇄ Nairobi trips." },
+      { property: "og:title", content: "Past Trips — NorthGo" },
+      { property: "og:description", content: "Review the completed NorthGo departures on the Isiolo ⇄ Nairobi route." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: HistoryPage,

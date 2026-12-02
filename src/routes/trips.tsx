@@ -146,8 +146,8 @@ function TripsPage() {
     <div className="min-h-screen bg-background pb-24 md:pb-0">
       <Header />
       <PullToRefresh onRefresh={() => refetch()}>
-      <div className="mx-auto max-w-6xl px-4 py-10 sm:py-12">
-        <h1 className="font-display text-4xl font-bold tracking-tight sm:text-5xl">Available trips</h1>
+      <div className="mx-auto max-w-6xl px-4 py-5 sm:py-8">
+        <h1 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">Available trips</h1>
         <p className="mt-2 text-muted-foreground">Reserve a seat — pay on board.</p>
 
         {/* SEARCH BAR */}
@@ -291,7 +291,7 @@ function TripsPage() {
             )}
           </div>
         ) : (
-          <div className="mt-8 space-y-10">
+          <div className="mt-5 space-y-8">
             <p className="text-sm text-muted-foreground">
               {filtered.length} trip{filtered.length === 1 ? "" : "s"} found
             </p>
@@ -300,7 +300,7 @@ function TripsPage() {
                 <h2 className="mb-4 text-sm font-semibold uppercase tracking-wider text-muted-foreground">
                   {formatDay(dayTrips[0].departure_time)}
                 </h2>
-                <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
                   {dayTrips.map((t) => <TripCard key={t.id} trip={t} />)}
                 </div>
               </div>

@@ -41,6 +41,10 @@ export const Route = createFileRoute("/my-bookings")({
     meta: [
       { title: "My Bookings — NorthGo" },
       { name: "description", content: "Manage your NorthGo bookings: view trips, download receipts, cancel reservations." },
+      { property: "og:title", content: "My NorthGo Bookings" },
+      { property: "og:description", content: "View tickets, download receipts and manage your NorthGo seat reservations." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: MyBookingsPage,

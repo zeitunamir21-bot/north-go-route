@@ -15,7 +15,16 @@ import { PromoCodesAdmin } from "@/components/PromoCodesAdmin";
 import { AdminDriverDocs } from "@/components/AdminDriverDocs";
 
 export const Route = createFileRoute("/admin/")({
-  head: () => ({ meta: [{ title: "Admin Dashboard — NorthGo" }] }),
+  head: () => ({
+    meta: [
+      { title: "NorthGo Admin — Trip and Driver Management" },
+      { name: "description", content: "Manage NorthGo trips, fares, driver applications, registration documents and booking operations." },
+      { property: "og:title", content: "NorthGo Admin Dashboard" },
+      { property: "og:description", content: "Manage NorthGo routes, trip fares and driver applications." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: AdminPage,
 });
 
