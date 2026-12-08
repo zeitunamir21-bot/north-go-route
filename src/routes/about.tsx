@@ -15,9 +15,9 @@ const URL = SITE_URL + "/about";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About NorthGo — Private Transport Isiolo ⇄ Nairobi, Kenya" },
-      { name: "description", content: "NorthGo connects travellers with verified drivers for private transport between Isiolo and Nairobi. Our story, services, route details and safety standards." },
-      { property: "og:title", content: "About NorthGo — Private Transport Isiolo ⇄ Nairobi" },
+      { title: "About Nortigo — Private Transport Isiolo ⇄ Nairobi, Kenya" },
+      { name: "description", content: "Nortigo connects travellers with verified drivers for private transport between Isiolo and Nairobi. Our story, services, route details and safety standards." },
+      { property: "og:title", content: "About Nortigo — Private Transport Isiolo ⇄ Nairobi" },
       { property: "og:description", content: "Verified drivers, fair fares and reliable daily private transport between Isiolo and Nairobi." },
       { property: "og:url", content: URL },
       { property: "og:type", content: "website" },
@@ -37,7 +37,7 @@ function AboutPage() {
         <span className="text-xs font-semibold uppercase tracking-wider text-primary">Our story</span>
         <h1 className="mt-3 font-display text-5xl font-bold tracking-tight">Built for the Isiolo ⇄ Nairobi corridor.</h1>
         <p className="mt-5 text-lg text-muted-foreground">
-          NorthGo started with one simple idea: travelers between Isiolo and Nairobi deserve a transparent,
+          Nortigo started with one simple idea: travelers between Isiolo and Nairobi deserve a transparent,
           trustworthy way to book a seat — without calling around, queuing at the stage, or risking a
           no-show. We connect everyday Kenyans with vetted Sienta drivers, real seat availability,
           and honest fares.
@@ -62,7 +62,7 @@ function AboutPage() {
 
         <h2 className="mt-14 font-display text-3xl font-bold tracking-tight">What we do</h2>
         <p className="mt-3 text-muted-foreground">
-          NorthGo is an online booking platform for private road transport between Isiolo and
+          Nortigo is an online booking platform for private road transport between Isiolo and
           Nairobi. Passengers browse daily departures, pick an exact seat, and reserve without
           paying anything upfront — the fare is settled with the driver on board, in cash or by
           M-Pesa. Drivers who own a 7-seater Sienta can join, publish their own departure times,

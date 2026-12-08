@@ -26,7 +26,7 @@ import { NotificationsToggle } from "@/components/NotificationsToggle";
 
 
 const SUPPORT_PHONE = "254790179834";
-const WHATSAPP_TEXT = encodeURIComponent("Hi NorthGo, I need help with a booking.");
+const WHATSAPP_TEXT = encodeURIComponent("Hi Nortigo, I need help with a booking.");
 
 type To =
   | "/"
@@ -53,7 +53,7 @@ const MAIN: { to: To; label: string; icon: typeof Home; exact?: boolean }[] = [
 const MORE: { to: To; label: string; icon: typeof Home }[] = [
   { to: "/driver", label: "Driver dashboard", icon: Car },
   { to: "/admin", label: "Admin", icon: ShieldCheck },
-  { to: "/about", label: "About NorthGo", icon: Info },
+  { to: "/about", label: "About Nortigo", icon: Info },
   { to: "/faq", label: "FAQ", icon: HelpCircle },
 ];
 
@@ -156,7 +156,7 @@ export function SideMenu() {
                 <MapPin className="h-5 w-5" />
               </span>
               <span className="font-display text-xl font-bold tracking-tight">
-                North<span className="text-primary">Go</span>
+                Nort<span className="text-primary">igo</span>
               </span>
             </span>
             <button

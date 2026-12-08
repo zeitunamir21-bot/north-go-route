@@ -44,7 +44,7 @@ export function RouteFlow() {
       <figure className="mt-3 overflow-hidden rounded-lg border border-border bg-muted">
         <img
           src={roadVehicles.url}
-          alt="NorthGo passenger vehicles stopped along the Isiolo–Nairobi road"
+          alt="Nortigo passenger vehicles stopped along the Isiolo–Nairobi road"
           width={1290}
           height={1713}
           loading="eager"

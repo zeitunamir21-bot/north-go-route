@@ -28,7 +28,7 @@ export function NotificationsToggle({ className = "" }: { className?: string }) 
     const result = await askNotificationPermission();
     setState(result);
     if (result === "granted") {
-      await showNotification("Notifications on", "We'll alert you about your NorthGo trips.");
+      await showNotification("Notifications on", "We'll alert you about your Nortigo trips.");
       toast.success("Notifications enabled");
     } else if (result === "denied") {
       toast.error("Notifications are blocked in your browser settings");

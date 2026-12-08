@@ -2,7 +2,7 @@ import { supabase } from "@/integrations/supabase/client";
 
 export const DOCS_BUCKET = "driver-docs";
 
-/** Documents required to register as a NorthGo driver. */
+/** Documents required to register as a Nortigo driver. */
 export const REQUIRED_DOCS = [
   { key: "driving_licence", label: "Driving licence" },
   { key: "national_id", label: "National ID (front & back)" },

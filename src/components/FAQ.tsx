@@ -23,8 +23,8 @@ const faqs = [
     a: "Yes. Create a free account and visit My Bookings to cancel a confirmed reservation. Cancelled seats are released back to other passengers immediately.",
   },
   {
-    q: "Are NorthGo drivers verified?",
-    a: "Every driver on NorthGo is approved by our admin team. You can view a driver's profile, vehicle, and plate number before you book.",
+    q: "Are Nortigo drivers verified?",
+    a: "Every driver on Nortigo is approved by our admin team. You can view a driver's profile, vehicle, and plate number before you book.",
   },
   {
     q: "Do you offer 7-seater Sienta booking for groups?",
@@ -40,7 +40,7 @@ export function FAQ() {
           Frequently asked questions
         </h2>
         <p className="mt-2 text-muted-foreground">
-          Everything you need to know about Isiolo ⇄ Nairobi travel with NorthGo.
+          Everything you need to know about Isiolo ⇄ Nairobi travel with Nortigo.
         </p>
       </div>
       <Accordion type="single" collapsible className="rounded-2xl border border-border bg-card px-2 shadow-[var(--shadow-card)]">

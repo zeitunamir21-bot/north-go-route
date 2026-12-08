@@ -59,7 +59,7 @@ export function PrivateHire() {
     const routeLabel =
       parsed.data.direction === "nairobi-isiolo" ? "Nairobi → Isiolo" : "Isiolo → Nairobi";
     const msg = [
-      "Hello NorthGo, I would like to hire a private car.",
+      "Hello Nortigo, I would like to hire a private car.",
       `Route: ${routeLabel}`,
       `Date: ${parsed.data.date}`,
       `Pickup point: ${parsed.data.pickup}`,

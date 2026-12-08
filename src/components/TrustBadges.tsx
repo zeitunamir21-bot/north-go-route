@@ -1,7 +1,7 @@
 import { ShieldCheck, BadgeCheck, Lock, Tag } from "lucide-react";
 
 const badges = [
-  { icon: ShieldCheck, title: "Vetted drivers", desc: "Every driver verified by NorthGo admins." },
+  { icon: ShieldCheck, title: "Vetted drivers", desc: "Every driver verified by Nortigo admins." },
   { icon: BadgeCheck, title: "Live seat availability", desc: "Check open seats before you reserve." },
   { icon: Lock, title: "No upfront pay", desc: "Pay the driver on board. Zero booking risk." },
   { icon: Tag, title: "Favourable fares", desc: "See the fare before confirming your seat." },

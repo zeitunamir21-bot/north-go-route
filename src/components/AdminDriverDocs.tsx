@@ -78,7 +78,7 @@ export function AdminDriverDocs({ drivers }: { drivers: { id: string; full_name:
         <h2 className="font-display text-2xl font-bold">Driver documents</h2>
       </div>
       <p className="mt-1 text-sm text-muted-foreground">
-        Private files visible to the NorthGo admin only.
+        Private files visible to the Nortigo admin only.
       </p>
 
       <div className="mt-4 space-y-4">

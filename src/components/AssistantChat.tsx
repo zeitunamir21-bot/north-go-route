@@ -84,7 +84,7 @@ export function AssistantChat() {
     <>
       <button
         type="button"
-        aria-label={open ? "Close assistant" : "Chat with the NorthGo assistant"}
+        aria-label={open ? "Close assistant" : "Chat with the Nortigo assistant"}
         onClick={() => setOpen((v) => !v)}
         className="fixed bottom-24 right-4 z-40 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg transition-transform hover:scale-105 active:scale-95"
       >
@@ -96,7 +96,7 @@ export function AssistantChat() {
           <div className="flex items-center gap-2 border-b bg-primary px-4 py-3 text-primary-foreground">
             <Bot className="h-5 w-5" />
             <div>
-              <p className="text-sm font-semibold">NorthGo Assistant</p>
+              <p className="text-sm font-semibold">Nortigo Assistant</p>
               <p className="text-xs opacity-80">Ask about bookings, routes and private hire</p>
             </div>
           </div>
@@ -104,7 +104,7 @@ export function AssistantChat() {
           <div ref={scrollRef} className="flex-1 space-y-3 overflow-y-auto p-3">
             {messages.length === 0 && (
               <div className="rounded-xl bg-muted p-3 text-sm text-muted-foreground">
-                Hi! I'm the NorthGo assistant. Ask me about booking a seat, our Isiolo ⇄ Nairobi
+                Hi! I'm the Nortigo assistant. Ask me about booking a seat, our Isiolo ⇄ Nairobi
                 trips, or hiring a whole car for yourself.
               </div>
             )}

@@ -10,11 +10,11 @@ const URL = SITE_URL + "/contact";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact NorthGo Support — Private Transport Isiolo ⇄ Nairobi" },
-      { name: "description", content: "Contact NorthGo support 7 days a week by email, WhatsApp or phone for private transport bookings, complaints, lost items and payment issues." },
-      { name: "keywords", content: "NorthGo booking support, North Go booking help, NorthGo support, NorthGo Kenya contact, NorthGo transport booking, private transport Kenya" },
-      { property: "og:title", content: "Contact NorthGo Support" },
-      { property: "og:description", content: "Email, WhatsApp or call NorthGo for help with Isiolo ⇄ Nairobi private transport bookings." },
+      { title: "Contact Nortigo Support — Private Transport Isiolo ⇄ Nairobi" },
+      { name: "description", content: "Contact Nortigo support 7 days a week by email, WhatsApp or phone for private transport bookings, complaints, lost items and payment issues." },
+      { name: "keywords", content: "Nortigo booking support, Nortigo booking help, Nortigo support, Nortigo Kenya contact, Nortigo transport booking, private transport Kenya" },
+      { property: "og:title", content: "Contact Nortigo Support" },
+      { property: "og:description", content: "Email, WhatsApp or call Nortigo for help with Isiolo ⇄ Nairobi private transport bookings." },
       { property: "og:url", content: URL },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/contact")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "ContactPage",
-          name: "Contact NorthGo Support",
+          name: "Contact Nortigo Support",
           url: URL,
           isPartOf: { "@id": SITE_URL + "/#website" },
           about: { "@id": SITE_URL + "/#organization" },
@@ -43,9 +43,9 @@ function ContactPage() {
       <Header />
       <section className="mx-auto max-w-4xl px-4 py-14 text-center">
         <span className="text-xs font-semibold uppercase tracking-wider text-primary">Support</span>
-        <h1 className="mt-3 font-display text-5xl font-bold tracking-tight">Contact NorthGo support.</h1>
+        <h1 className="mt-3 font-display text-5xl font-bold tracking-tight">Contact Nortigo support.</h1>
         <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-          Talk to a real person about your NorthGo private transport booking. We're on WhatsApp and
+          Talk to a real person about your Nortigo private transport booking. We're on WhatsApp and
           email 7 days a week and respond within minutes during operating hours (6 AM – 10 PM EAT).
         </p>
       </section>

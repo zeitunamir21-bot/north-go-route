@@ -20,18 +20,18 @@ const HOME_URL = SITE_URL + "/";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "NorthGo Booking — Isiolo ⇄ Nairobi Transport" },
+      { title: "Nortigo Booking — Isiolo ⇄ Nairobi Transport" },
       {
         name: "description",
-        content: "Choose Isiolo–Nairobi or Nairobi–Isiolo, check live seat availability, and reserve with NorthGo. Pay on board.",
+        content: "Choose Isiolo–Nairobi or Nairobi–Isiolo, check live seat availability, and reserve with Nortigo. Pay on board.",
       },
-      { property: "og:title", content: "NorthGo Booking — Isiolo ⇄ Nairobi Transport" },
-      { property: "og:description", content: "Choose a route, find a seat, and pay on board with NorthGo." },
+      { property: "og:title", content: "Nortigo Booking — Isiolo ⇄ Nairobi Transport" },
+      { property: "og:description", content: "Choose a route, find a seat, and pay on board with Nortigo." },
       { property: "og:url", content: HOME_URL },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "NorthGo Booking — Isiolo ⇄ Nairobi Transport" },
-      { name: "twitter:description", content: "Choose a route, find a seat, and pay on board with NorthGo." },
+      { name: "twitter:title", content: "Nortigo Booking — Isiolo ⇄ Nairobi Transport" },
+      { name: "twitter:description", content: "Choose a route, find a seat, and pay on board with Nortigo." },
     ],
     links: [{ rel: "canonical", href: HOME_URL }],
     scripts: [
@@ -43,16 +43,16 @@ export const Route = createFileRoute("/")({
             {
               "@type": "WebPage",
               "@id": `${HOME_URL}#webpage`,
-              name: "NorthGo Booking — Isiolo ⇄ Nairobi Transport",
+              name: "Nortigo Booking — Isiolo ⇄ Nairobi Transport",
               url: HOME_URL,
-              description: "Choose a NorthGo route between Isiolo and Nairobi, check available seats, and reserve online.",
+              description: "Choose a Nortigo route between Isiolo and Nairobi, check available seats, and reserve online.",
               isPartOf: { "@id": SITE_URL + "/#website" },
               about: { "@id": SITE_URL + "/#organization" },
             },
             {
               "@type": "Service",
               "@id": `${HOME_URL}#booking-service`,
-              name: "NorthGo private transport booking",
+              name: "Nortigo private transport booking",
               serviceType: "Private transport booking",
               provider: { "@id": SITE_URL + "/#organization" },
               areaServed: ["Isiolo", "Nairobi", "Kenya"],
@@ -96,7 +96,7 @@ function Home() {
 
       <main className="mx-auto max-w-5xl px-4">
         <section className="pt-5 sm:pt-8">
-          <p className="text-xs font-semibold uppercase text-primary">NorthGo · Isiolo ⇄ Nairobi</p>
+          <p className="text-xs font-semibold uppercase text-primary">Nortigo · Isiolo ⇄ Nairobi</p>
           <h1 className="mt-1 font-display text-2xl font-bold sm:text-3xl">Where are you travelling?</h1>
           <p className="mt-1 text-sm text-muted-foreground">Choose a direction to see available seats.</p>
 

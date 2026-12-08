@@ -38,7 +38,7 @@
 :root {
   --radius: 0.875rem;
 
-  /* NorthGo app palette: clean white, deep navy and restrained blue. */
+  /* Nortigo app palette: clean white, deep navy and restrained blue. */
   --background: oklch(0.99 0.004 250);
   --foreground: oklch(0.19 0.035 255);
 

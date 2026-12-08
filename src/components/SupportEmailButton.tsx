@@ -6,26 +6,26 @@ import { cn } from "@/lib/utils";
 const SUPPORT_ADDRESS = "zeitun101@swiftlyme.com";
 
 export const SUPPORT_TOPICS = [
-  { key: "booking", label: "Booking inquiry", subject: "NorthGo booking inquiry" },
-  { key: "support", label: "Customer support", subject: "NorthGo customer support request" },
-  { key: "feedback", label: "Feedback", subject: "NorthGo feedback" },
-  { key: "complaint", label: "Complaint", subject: "NorthGo complaint" },
+  { key: "booking", label: "Booking inquiry", subject: "Nortigo booking inquiry" },
+  { key: "support", label: "Customer support", subject: "Nortigo customer support request" },
+  { key: "feedback", label: "Feedback", subject: "Nortigo feedback" },
+  { key: "complaint", label: "Complaint", subject: "Nortigo complaint" },
   {
     key: "misconduct",
     label: "Report driver misconduct",
-    subject: "NorthGo report: driver misconduct",
+    subject: "Nortigo report: driver misconduct",
   },
   {
     key: "driving",
     label: "Reckless driving / overspeeding",
-    subject: "NorthGo report: reckless driving or overspeeding",
+    subject: "Nortigo report: reckless driving or overspeeding",
   },
-  { key: "lost", label: "Lost item", subject: "NorthGo lost item report" },
-  { key: "payment", label: "Payment issue", subject: "NorthGo payment issue" },
-  { key: "other", label: "Something else", subject: "NorthGo support" },
+  { key: "lost", label: "Lost item", subject: "Nortigo lost item report" },
+  { key: "payment", label: "Payment issue", subject: "Nortigo payment issue" },
+  { key: "other", label: "Something else", subject: "Nortigo support" },
 ] as const;
 
-export function supportMailto(subject = "NorthGo support", body?: string) {
+export function supportMailto(subject = "Nortigo support", body?: string) {
   const params = new URLSearchParams({ subject });
   if (body) params.set("body", body);
   return `mailto:${SUPPORT_ADDRESS}?${params.toString()}`;
@@ -41,7 +41,7 @@ type Props = {
 
 /** Primary support call-to-action. Opens the visitor's email app; no address is shown. */
 export function SupportEmailButton({
-  subject = "NorthGo support",
+  subject = "Nortigo support",
   label = "Contact Support",
   className,
   variant = "default",
@@ -61,8 +61,8 @@ export function SupportEmailIcon({ className }: { className?: string }) {
   return (
     <a
       href={supportMailto()}
-      aria-label="Email NorthGo support"
-      title="Email NorthGo support"
+      aria-label="Email Nortigo support"
+      title="Email Nortigo support"
       className={cn(
         "inline-flex h-10 w-10 items-center justify-center rounded-xl border border-border transition hover:border-primary hover:text-primary",
         className,

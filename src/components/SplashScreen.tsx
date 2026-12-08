@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { MapPin } from "lucide-react";
 
 /**
- * Minimal brand splash: the NorthGo pin mark and wordmark fade + zoom in on a
+ * Minimal brand splash: the Nortigo pin mark and wordmark fade + zoom in on a
  * clean surface, then the whole layer fades out.
  */
 export function SplashScreen({ onFinished }: { onFinished?: () => void }) {
@@ -30,7 +30,7 @@ export function SplashScreen({ onFinished }: { onFinished?: () => void }) {
         <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-[var(--elevation-2)]">
           <MapPin className="h-9 w-9" strokeWidth={2.25} />
         </div>
-        <h1 className="font-display text-3xl font-bold tracking-tight text-primary">NorthGo</h1>
+        <h1 className="font-display text-3xl font-bold tracking-tight text-primary">Nortigo</h1>
       </div>
     </div>
   );

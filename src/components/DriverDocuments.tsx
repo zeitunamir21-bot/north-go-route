@@ -45,7 +45,7 @@ export function DriverDocuments({ userId, driverId }: { userId: string; driverId
     setBusy(null);
     if (error) toast.error(error);
     else {
-      toast.success(`${docLabel(docType)} uploaded — sent to NorthGo admin for review`);
+      toast.success(`${docLabel(docType)} uploaded — sent to Nortigo admin for review`);
       refetch();
     }
   }
@@ -74,7 +74,7 @@ export function DriverDocuments({ userId, driverId }: { userId: string; driverId
         <h2 className="font-display text-xl font-bold">Registration documents</h2>
       </div>
       <p className="mt-1 text-sm text-muted-foreground">
-        Upload clear photos or PDFs. Only the NorthGo admin can view these files — they are never public.
+        Upload clear photos or PDFs. Only the Nortigo admin can view these files — they are never public.
       </p>
 
       <div className="mt-5 space-y-3">

@@ -25,7 +25,7 @@ const faqEntries = [
     a: "Yes. Create a free account and visit My Bookings to cancel a confirmed reservation.",
   },
   {
-    q: "Are NorthGo drivers verified?",
+    q: "Are Nortigo drivers verified?",
     a: "Every driver is approved by our admin team. You can view a driver's profile, vehicle and plate number before booking.",
   },
 ];
@@ -33,13 +33,13 @@ const faqEntries = [
 export const Route = createFileRoute("/faq")({
   head: () => ({
     meta: [
-      { title: "NorthGo Booking FAQ — Isiolo ⇄ Nairobi Private Transport" },
-      { name: "description", content: "Answers to common NorthGo booking questions: how to book, cancel, fares, pickup points and driver verification for Isiolo ⇄ Nairobi private transport." },
-      { name: "keywords", content: "NorthGo booking, North Go booking, NorthGo booking help, Isiolo Nairobi transport, private transport Kenya" },
+      { title: "Nortigo Booking FAQ — Isiolo ⇄ Nairobi Private Transport" },
+      { name: "description", content: "Answers to common Nortigo booking questions: how to book, cancel, fares, pickup points and driver verification for Isiolo ⇄ Nairobi private transport." },
+      { name: "keywords", content: "Nortigo booking, Nortigo booking, Nortigo booking help, Isiolo Nairobi transport, private transport Kenya" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:title", content: "NorthGo FAQ — Isiolo ⇄ Nairobi" },
-      { property: "og:description", content: "Common questions about NorthGo Isiolo ⇄ Nairobi seat bookings." },
+      { property: "og:title", content: "Nortigo FAQ — Isiolo ⇄ Nairobi" },
+      { property: "og:description", content: "Common questions about Nortigo Isiolo ⇄ Nairobi seat bookings." },
       { property: "og:url", content: URL },
     ],
     links: [{ rel: "canonical", href: URL }],

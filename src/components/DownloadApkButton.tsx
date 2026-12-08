@@ -24,12 +24,12 @@ export function DownloadApkButton({
   return (
     <a
       href={APK_URL}
-      download="northgo.apk"
+      download="nortigo.apk"
       // Embedded preview iframes block same-tab downloads — open in a new tab.
       target="_blank"
       rel="noopener noreferrer"
       className={`${base} ${styles} ${className}`}
-      aria-label="Download the NorthGo Android app (APK)"
+      aria-label="Download the Nortigo Android app (APK)"
     >
       <Download className="h-4 w-4" />
       <span>Download App</span>

@@ -13,19 +13,19 @@ const URL = SITE_URL + "/drivers";
 export const Route = createFileRoute("/drivers")({
   head: () => ({
     meta: [
-      { title: "Verified NorthGo Drivers — Isiolo ⇄ Nairobi NorthGo Booking" },
+      { title: "Verified Nortigo Drivers — Isiolo ⇄ Nairobi Nortigo Booking" },
       {
         name: "description",
         content:
-          "Meet NorthGo's approved drivers and view their experience, languages, vehicle and trip details before booking.",
+          "Meet Nortigo's approved drivers and view their experience, languages, vehicle and trip details before booking.",
       },
-      { property: "og:title", content: "NorthGo Drivers — Isiolo ⇄ Nairobi" },
-      { property: "og:description", content: "Driver profiles, vehicle details and upcoming NorthGo trips." },
+      { property: "og:title", content: "Nortigo Drivers — Isiolo ⇄ Nairobi" },
+      { property: "og:description", content: "Driver profiles, vehicle details and upcoming Nortigo trips." },
       { property: "og:url", content: URL },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "NorthGo Drivers" },
-      { name: "twitter:description", content: "Driver profiles, vehicle details and upcoming NorthGo trips." },
+      { name: "twitter:title", content: "Nortigo Drivers" },
+      { name: "twitter:description", content: "Driver profiles, vehicle details and upcoming Nortigo trips." },
     ],
     links: [{ rel: "canonical", href: URL }],
   }),
@@ -52,7 +52,7 @@ function DriversPage() {
     <div className="min-h-screen bg-background pb-20 md:pb-0">
       <Header />
       <div className="mx-auto max-w-6xl px-4 py-12">
-        <h1 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">NorthGo drivers</h1>
+        <h1 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Nortigo drivers</h1>
         <p className="mt-2 max-w-2xl text-muted-foreground">
           View driver experience, vehicle information and upcoming trips before you reserve a seat.
         </p>

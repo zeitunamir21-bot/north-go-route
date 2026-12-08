@@ -1,6 +1,6 @@
-# NorthGo
+# Nortigo
 
-NorthGo — Intercity Ride Booking MVP
+Nortigo — Intercity Ride Booking MVP
 
 Route: Isiolo ⇄ Nairobi
 

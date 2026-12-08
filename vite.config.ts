@@ -25,8 +25,8 @@ export default defineConfig({
         devOptions: { enabled: false },
 
         manifest: {
-          name: "NorthGo — Isiolo ⇄ Nairobi",
-          short_name: "NorthGo",
+          name: "Nortigo — Isiolo ⇄ Nairobi",
+          short_name: "Nortigo",
           description:
             "Book your Isiolo ⇄ Nairobi seat online. Reliable Kenyan intercity travel, pay on board.",
           start_url: "/",

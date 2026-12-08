@@ -25,13 +25,13 @@ import { haptic, passengerStore, useAppSetting, type SavedPassenger } from "@/li
 export const Route = createFileRoute("/profile")({
   head: () => ({
     meta: [
-      { title: "Profile — NorthGo Account & Settings" },
+      { title: "Profile — Nortigo Account & Settings" },
       {
         name: "description",
         content:
-          "Manage your NorthGo profile: saved passenger details, booking history, notification settings and dark mode.",
+          "Manage your Nortigo profile: saved passenger details, booking history, notification settings and dark mode.",
       },
-      { property: "og:title", content: "Profile — NorthGo Account & Settings" },
+      { property: "og:title", content: "Profile — Nortigo Account & Settings" },
       {
         property: "og:description",
         content: "Saved passengers, booking history, notifications and appearance settings.",
@@ -77,7 +77,7 @@ function ProfilePage() {
       <Header />
 
       <main className="mx-auto max-w-2xl px-4 py-6">
-        <h1 className="sr-only">Your NorthGo profile</h1>
+        <h1 className="sr-only">Your Nortigo profile</h1>
 
         <section className="m3-card flex items-center gap-4 p-5">
           <div className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary">
@@ -88,7 +88,7 @@ function ProfilePage() {
               {session ? (user?.email ?? "Signed in") : "Guest traveller"}
             </p>
             <p className="text-xs text-muted-foreground">
-              {session ? "NorthGo account" : "Sign in to sync your tickets across devices"}
+              {session ? "Nortigo account" : "Sign in to sync your tickets across devices"}
             </p>
           </div>
           {session ? (

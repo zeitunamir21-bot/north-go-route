@@ -14,14 +14,14 @@ export function ContactSupport() {
               Need help with a private transport booking?
             </h2>
             <p className="mt-2 text-muted-foreground">
-              NorthGo support is on WhatsApp 7 days a week. Reach out about trip changes, refunds,
+              Nortigo support is on WhatsApp 7 days a week. Reach out about trip changes, refunds,
               fares, or anything else on the Isiolo ⇄ Nairobi route.
             </p>
           </div>
           <div className="flex flex-col gap-2">
             <Button asChild size="lg" className="h-12 rounded-xl">
               <a
-                href={`https://wa.me/${WA}?text=${encodeURIComponent("Hi NorthGo, I need help with a booking.")}`}
+                href={`https://wa.me/${WA}?text=${encodeURIComponent("Hi Nortigo, I need help with a booking.")}`}
                 target="_blank"
                 rel="noreferrer"
               >

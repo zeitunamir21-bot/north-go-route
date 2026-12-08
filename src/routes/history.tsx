@@ -11,10 +11,10 @@ import { History as HistoryIcon, MapPin, Users } from "lucide-react";
 export const Route = createFileRoute("/history")({
   head: () => ({
     meta: [
-      { title: "Trip History — NorthGo" },
+      { title: "Trip History — Nortigo" },
       { name: "description", content: "Browse past Isiolo ⇄ Nairobi trips." },
-      { property: "og:title", content: "Past Trips — NorthGo" },
-      { property: "og:description", content: "Review the completed NorthGo departures on the Isiolo ⇄ Nairobi route." },
+      { property: "og:title", content: "Past Trips — Nortigo" },
+      { property: "og:description", content: "Review the completed Nortigo departures on the Isiolo ⇄ Nairobi route." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

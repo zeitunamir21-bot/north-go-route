@@ -34,7 +34,7 @@ export function Header() {
             <MapPin className="h-5 w-5" />
           </div>
           <span className="font-display text-xl font-bold tracking-tight">
-            North<span className="text-primary">Go</span>
+            Nort<span className="text-primary">igo</span>
           </span>
         </Link>
         <nav className="hidden items-center gap-1 text-sm font-medium md:flex">

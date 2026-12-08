@@ -4,7 +4,7 @@ const SITE_URL = "https://north-go-route.lovable.app";
 
 const config: CapacitorConfig = {
   appId: "app.northgo.rides",
-  appName: "NorthGo",
+  appName: "Nortigo",
   webDir: "capacitor-shell",
   server: {
     url: SITE_URL,
