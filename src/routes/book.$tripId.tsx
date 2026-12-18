@@ -30,10 +30,10 @@ type TripDriverProfile = {
 export const Route = createFileRoute("/book/$tripId")({
   head: () => ({
     meta: [
-      { title: "Reserve a Seat — NorthGo Isiolo ⇄ Nairobi" },
-      { name: "description", content: "Choose seats, enter your passenger details and reserve a NorthGo trip. Pay on board in cash or M-Pesa." },
-      { property: "og:title", content: "Reserve a NorthGo Seat" },
-      { property: "og:description", content: "Select your seats and confirm your NorthGo trip reservation." },
+      { title: "Reserve a Seat — Nortigo Isiolo ⇄ Nairobi" },
+      { name: "description", content: "Choose seats, enter your passenger details and reserve a Nortigo trip. Pay on board in cash or M-Pesa." },
+      { property: "og:title", content: "Reserve a Nortigo Seat" },
+      { property: "og:description", content: "Select your seats and confirm your Nortigo trip reservation." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

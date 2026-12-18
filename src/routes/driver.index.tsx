@@ -17,10 +17,10 @@ import { DriverDocuments } from "@/components/DriverDocuments";
 export const Route = createFileRoute("/driver/")({
   head: () => ({
     meta: [
-      { title: "NorthGo Driver Dashboard — Trips and Applications" },
-      { name: "description", content: "Manage your NorthGo driver profile, registration documents, vehicle details and scheduled trips." },
-      { property: "og:title", content: "NorthGo Driver Dashboard" },
-      { property: "og:description", content: "Manage driver details, trip schedules and passenger bookings on NorthGo." },
+      { title: "Nortigo Driver Dashboard — Trips and Applications" },
+      { name: "description", content: "Manage your Nortigo driver profile, registration documents, vehicle details and scheduled trips." },
+      { property: "og:title", content: "Nortigo Driver Dashboard" },
+      { property: "og:description", content: "Manage driver details, trip schedules and passenger bookings on Nortigo." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -207,7 +207,7 @@ function DriverPage() {
         {driver && driver.status === "rejected" && (
           <div className="mt-8 rounded-2xl border border-destructive/40 bg-destructive/10 p-6">
             <h2 className="font-display text-xl font-bold text-destructive">Application rejected</h2>
-            <p className="mt-1 text-sm text-muted-foreground">Contact NorthGo support for more info.</p>
+            <p className="mt-1 text-sm text-muted-foreground">Contact Nortigo support for more info.</p>
           </div>
         )}
 

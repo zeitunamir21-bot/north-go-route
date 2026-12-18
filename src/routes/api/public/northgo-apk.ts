@@ -18,7 +18,7 @@ export const Route = createFileRoute("/api/public/northgo-apk")({
           status: 200,
           headers: {
             "content-type": "application/vnd.android.package-archive",
-            "content-disposition": 'attachment; filename="northgo.apk"',
+            "content-disposition": 'attachment; filename="nortigo.apk"',
             "cache-control": "public, max-age=3600",
             ...(upstream.headers.get("content-length")
               ? { "content-length": upstream.headers.get("content-length")! }

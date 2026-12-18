@@ -12,10 +12,10 @@ import { Loader2 } from "lucide-react";
 export const Route = createFileRoute("/admin/login")({
   head: () => ({
     meta: [
-      { title: "NorthGo Administrator Sign In" },
-      { name: "description", content: "Sign in to the NorthGo administrator area to manage trips and driver applications." },
-      { property: "og:title", content: "NorthGo Administrator Sign In" },
-      { property: "og:description", content: "Administrator access to NorthGo trip and application management." },
+      { title: "Nortigo Administrator Sign In" },
+      { name: "description", content: "Sign in to the Nortigo administrator area to manage trips and driver applications." },
+      { property: "og:title", content: "Nortigo Administrator Sign In" },
+      { property: "og:description", content: "Administrator access to Nortigo trip and application management." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -59,7 +59,7 @@ function LoginPage() {
         <div className="rounded-2xl border border-border bg-card p-8 shadow-[var(--shadow-card)]">
           <h1 className="font-display text-3xl font-bold">Admin sign in</h1>
           <p className="mt-1 text-sm text-muted-foreground">
-            Restricted to NorthGo administrators.
+            Restricted to Nortigo administrators.
           </p>
           <form onSubmit={onSubmit} className="mt-6 space-y-4">
             <div>
@@ -96,7 +96,7 @@ function LoginPage() {
             </Button>
           </form>
           <div className="mt-6 border-t border-border pt-4 text-center text-xs text-muted-foreground">
-            <Link to="/">← Back to NorthGo</Link>
+            <Link to="/">← Back to Nortigo</Link>
           </div>
         </div>
       </div>

@@ -35,7 +35,7 @@ export const Route = createFileRoute("/faq")({
     meta: [
       { title: "Nortigo Booking FAQ — Isiolo ⇄ Nairobi Private Transport" },
       { name: "description", content: "Answers to common Nortigo booking questions: how to book, cancel, fares, pickup points and driver verification for Isiolo ⇄ Nairobi private transport." },
-      { name: "keywords", content: "Nortigo booking, Nortigo booking, Nortigo booking help, Isiolo Nairobi transport, private transport Kenya" },
+      { name: "keywords", content: "Nortigo booking, Nortigo booking help, Isiolo Nairobi transport, private transport Kenya" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Nortigo FAQ — Isiolo ⇄ Nairobi" },

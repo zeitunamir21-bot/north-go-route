@@ -15,15 +15,15 @@ export const Route = createFileRoute("/driver/$driverId")({
     const url = `${SITE_URL}/driver/${params.driverId}`;
     return {
       meta: [
-        { title: "Driver profile — NorthGo" },
+        { title: "Driver profile — Nortigo" },
         {
           name: "description",
-          content: "View a NorthGo driver's profile, vehicle details and upcoming Isiolo–Nairobi trips.",
+          content: "View a Nortigo driver's profile, vehicle details and upcoming Isiolo–Nairobi trips.",
         },
-        { property: "og:title", content: "NorthGo Driver Profile" },
+        { property: "og:title", content: "Nortigo Driver Profile" },
         {
           property: "og:description",
-          content: "Driver profile, vehicle details and upcoming NorthGo trips.",
+          content: "Driver profile, vehicle details and upcoming Nortigo trips.",
         },
         { property: "og:type", content: "profile" },
         { property: "og:url", content: url },

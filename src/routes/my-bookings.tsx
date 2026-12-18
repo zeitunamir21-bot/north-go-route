@@ -39,10 +39,10 @@ type MyBooking = {
 export const Route = createFileRoute("/my-bookings")({
   head: () => ({
     meta: [
-      { title: "My Bookings — NorthGo" },
-      { name: "description", content: "Manage your NorthGo bookings: view trips, download receipts, cancel reservations." },
-      { property: "og:title", content: "My NorthGo Bookings" },
-      { property: "og:description", content: "View tickets, download receipts and manage your NorthGo seat reservations." },
+      { title: "My Bookings — Nortigo" },
+      { name: "description", content: "Manage your Nortigo bookings: view trips, download receipts, cancel reservations." },
+      { property: "og:title", content: "My Nortigo Bookings" },
+      { property: "og:description", content: "View tickets, download receipts and manage your Nortigo seat reservations." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -80,7 +80,7 @@ function MyBookingsPage() {
   function downloadReceipt(b: MyBooking) {
     const total = Number(b.trip.price) * b.seats;
     const text = [
-      "NORTHGO BOOKING RECEIPT",
+      "NORTIGO BOOKING RECEIPT",
       "========================",
       "",
       `Booking ID: ${b.id}`,
@@ -99,13 +99,13 @@ function MyBookingsPage() {
       `Per seat:   ${formatKES(b.trip.price)}`,
       `TOTAL:      ${formatKES(total)} — pay on board`,
       "",
-      "Thank you for travelling with NorthGo.",
+      "Thank you for travelling with Nortigo.",
     ].join("\n");
     const blob = new Blob([text], { type: "text/plain" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `northgo-receipt-${b.id.slice(0, 8)}.txt`;
+    a.download = `nortigo-receipt-${b.id.slice(0, 8)}.txt`;
     a.click();
     URL.revokeObjectURL(url);
   }

@@ -12,14 +12,14 @@ import { Loader2, UserRound, Car } from "lucide-react";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Sign in to NorthGo — Manage your Isiolo Nairobi bookings" },
+      { title: "Sign in to Nortigo — Manage your Isiolo Nairobi bookings" },
       {
         name: "description",
         content:
-          "Create a NorthGo account to track, cancel, or rebook your Isiolo ⇄ Nairobi trips. Free, secure passenger access.",
+          "Create a Nortigo account to track, cancel, or rebook your Isiolo ⇄ Nairobi trips. Free, secure passenger access.",
       },
-      { property: "og:title", content: "Sign in or Create an Account — NorthGo" },
-      { property: "og:description", content: "Access your NorthGo bookings and manage passenger or driver account details." },
+      { property: "og:title", content: "Sign in or Create an Account — Nortigo" },
+      { property: "og:description", content: "Access your Nortigo bookings and manage passenger or driver account details." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -77,7 +77,7 @@ function AuthPage() {
           </h1>
           <p className="mt-1 text-sm text-muted-foreground">
             {mode === "signin"
-              ? "Sign in to view and manage your NorthGo bookings."
+              ? "Sign in to view and manage your Nortigo bookings."
               : "Track your trips, cancel bookings, and get receipts."}
           </p>
 

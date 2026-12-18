@@ -17,10 +17,10 @@ import { AdminDriverDocs } from "@/components/AdminDriverDocs";
 export const Route = createFileRoute("/admin/")({
   head: () => ({
     meta: [
-      { title: "NorthGo Admin — Trip and Driver Management" },
-      { name: "description", content: "Manage NorthGo trips, fares, driver applications, registration documents and booking operations." },
-      { property: "og:title", content: "NorthGo Admin Dashboard" },
-      { property: "og:description", content: "Manage NorthGo routes, trip fares and driver applications." },
+      { title: "Nortigo Admin — Trip and Driver Management" },
+      { name: "description", content: "Manage Nortigo trips, fares, driver applications, registration documents and booking operations." },
+      { property: "og:title", content: "Nortigo Admin Dashboard" },
+      { property: "og:description", content: "Manage Nortigo routes, trip fares and driver applications." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -435,7 +435,7 @@ function exportBookingsCSV(trips: any[], bookings: any[]) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `northgo-bookings-${new Date().toISOString().slice(0, 10)}.csv`;
+  a.download = `nortigo-bookings-${new Date().toISOString().slice(0, 10)}.csv`;
   a.click();
   URL.revokeObjectURL(url);
 }
@@ -455,7 +455,7 @@ function TripForm({ editing, onDone }: { editing: Trip | null; onDone: () => voi
     departure_time: editing ? toLocalInput(editing.departure_time) : "",
     pickup_point: editing?.pickup_point ?? "Total Petrol Station, Isiolo",
     total_seats: editing?.total_seats ?? 7,
-    driver_name: editing?.driver_name ?? "NorthGo Driver",
+    driver_name: editing?.driver_name ?? "Nortigo Driver",
     driver_phone: editing?.driver_phone ?? "+254790179834",
     price: editing?.price ?? 1300,
   }));

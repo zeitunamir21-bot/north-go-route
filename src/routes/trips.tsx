@@ -20,7 +20,7 @@ export const Route = createFileRoute("/trips")({
     meta: [
       { title: "Nortigo Booking — Available Isiolo ⇄ Nairobi Trips" },
       { name: "description", content: "Browse upcoming Nortigo private transport trips between Isiolo and Nairobi. Live seat availability, verified Kenyan drivers, reserve online and pay on board." },
-      { name: "keywords", content: "Nortigo booking, Nortigo booking, Nortigo transport booking, Nortigo Kenya booking, Isiolo Nairobi transport, Nairobi Isiolo transport, private transport Kenya" },
+      { name: "keywords", content: "Nortigo booking, Nortigo transport booking, Nortigo Kenya booking, Isiolo Nairobi transport, Nairobi Isiolo transport, private transport Kenya" },
       { property: "og:title", content: "Available Trips — Nortigo Private Transport" },
       { property: "og:description", content: "Live seat availability for daily Isiolo ⇄ Nairobi private transport. Reserve online, pay on board." },
       { property: "og:url", content: TRIPS_URL },

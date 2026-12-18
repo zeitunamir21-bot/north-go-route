@@ -15,10 +15,10 @@ const URL = SITE_URL + "/isiolo-to-nairobi";
 export const Route = createFileRoute("/isiolo-to-nairobi")({
   head: () => ({
     meta: [
-      { title: "Isiolo to Nairobi NorthGo Booking — Private Transport Kenya" },
-      { name: "description", content: "Book Isiolo to Nairobi private transport with NorthGo. Daily 7-seater Sienta trips on the A2 highway, verified Kenyan drivers, favourable fares, pay on board." },
-      { name: "keywords", content: "Isiolo to Nairobi NorthGo booking, NorthGo booking, North Go booking, NorthGo Isiolo booking, Isiolo Nairobi transport, private transport Isiolo, NorthGo private transport, private transport Kenya" },
-      { property: "og:title", content: "Isiolo to Nairobi — NorthGo Private Transport Booking" },
+      { title: "Isiolo to Nairobi Nortigo Booking — Private Transport Kenya" },
+      { name: "description", content: "Book Isiolo to Nairobi private transport with Nortigo. Daily 7-seater Sienta trips on the A2 highway, verified Kenyan drivers, favourable fares, pay on board." },
+      { name: "keywords", content: "Isiolo to Nairobi Nortigo booking, Nortigo booking, Nortigo Isiolo booking, Isiolo Nairobi transport, private transport Isiolo, Nortigo private transport, private transport Kenya" },
+      { property: "og:title", content: "Isiolo to Nairobi — Nortigo Private Transport Booking" },
       { property: "og:description", content: "Daily Isiolo to Nairobi private transport. Verified drivers, real seat availability, pay on board." },
       { property: "og:url", content: URL },
       { property: "og:type", content: "website" },
@@ -33,7 +33,7 @@ export const Route = createFileRoute("/isiolo-to-nairobi")({
           "@type": "Service",
           serviceType: "Intercity 7-seater Sienta transport",
           areaServed: ["Isiolo", "Nairobi", "Kenya"],
-          provider: { "@type": "Organization", name: "NorthGo" },
+          provider: { "@type": "Organization", name: "Nortigo" },
         }),
       },
     ],

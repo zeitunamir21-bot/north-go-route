@@ -13,10 +13,10 @@ import { toast } from "sonner";
 export const Route = createFileRoute("/booking/$bookingId")({
   head: () => ({
     meta: [
-      { title: "NorthGo Booking Confirmation — Your Trip Details" },
-      { name: "description", content: "View your NorthGo seat reservation, trip details and driver contact information." },
-      { property: "og:title", content: "NorthGo Booking Confirmation" },
-      { property: "og:description", content: "Your reserved NorthGo trip details and driver contact information." },
+      { title: "Nortigo Booking Confirmation — Your Trip Details" },
+      { name: "description", content: "View your Nortigo seat reservation, trip details and driver contact information." },
+      { property: "og:title", content: "Nortigo Booking Confirmation" },
+      { property: "og:description", content: "Your reserved Nortigo trip details and driver contact information." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -257,7 +257,7 @@ function ShareCard({
 }) {
   const origin = typeof window !== "undefined" ? window.location.origin : SITE_URL;
   const tripLink = `${origin}/book/${tripId}?promo=FRIEND50&ref=${bookingId.slice(0, 8)}`;
-  const shareText = `I just booked ${tripRoute} on NorthGo for ${formatDateTime(departure)}. Use code FRIEND50 for KES 50 off your first ride: ${tripLink}`;
+  const shareText = `I just booked ${tripRoute} on Nortigo for ${formatDateTime(departure)}. Use code FRIEND50 for KES 50 off your first ride: ${tripLink}`;
 
   async function copy() {
     try {
@@ -272,7 +272,7 @@ function ShareCard({
     if (typeof navigator !== "undefined" && (navigator as Navigator & { share?: (data: ShareData) => Promise<void> }).share) {
       try {
         await (navigator as Navigator & { share: (data: ShareData) => Promise<void> }).share({
-          title: "NorthGo booking",
+          title: "Nortigo booking",
           text: shareText,
           url: tripLink,
         });
@@ -293,7 +293,7 @@ function ShareCard({
         <div className="flex-1">
           <h3 className="font-display text-lg font-bold">Refer a friend — KES 50 off each</h3>
           <p className="mt-1 text-sm text-muted-foreground">
-            Share NorthGo with friends and family. They get KES 50 off their first booking with code{" "}
+            Share Nortigo with friends and family. They get KES 50 off their first booking with code{" "}
             <span className="rounded bg-muted px-1.5 py-0.5 font-mono text-xs font-bold text-foreground">FRIEND50</span>.
           </p>
         </div>

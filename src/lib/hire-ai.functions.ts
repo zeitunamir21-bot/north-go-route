@@ -25,7 +25,7 @@ export const draftHireRequest = createServerFn({ method: "POST" })
       const result = streamText({
         model: provider.responses("openai/gpt-6-astra"),
         system:
-          "You write short, polite WhatsApp private-hire requests for NorthGo Transport (Isiolo ⇄ Nairobi, 7-seater Sienta). Start with 'Hello NorthGo,'. Organise the traveller's extra needs (luggage, stops, timing, passengers, special requests) as clear bullet points. Do not invent details, prices or phone numbers. Max 120 words. Plain text only.",
+          "You write short, polite WhatsApp private-hire requests for Nortigo Transport (Isiolo ⇄ Nairobi, 7-seater Sienta). Start with 'Hello Nortigo,'. Organise the traveller's extra needs (luggage, stops, timing, passengers, special requests) as clear bullet points. Do not invent details, prices or phone numbers. Max 120 words. Plain text only.",
         messages: [
           {
             role: "user",
