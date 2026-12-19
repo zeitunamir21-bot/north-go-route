@@ -138,7 +138,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               "@type": "Organization",
               "@id": SITE_URL + "/#organization",
               name: "Nortigo",
-              alternateName: ["Nortigo", "Nortigo Kenya", "Nortigo Booking", "Nortigo Booking", "Nortigo Transport"],
               url: SITE_URL,
               logo: SITE_URL + "/icon-512.png",
               description:
@@ -156,8 +155,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               "@type": "WebSite",
               "@id": SITE_URL + "/#website",
               url: SITE_URL,
-              name: "Nortigo Booking",
-              alternateName: ["Nortigo", "Nortigo booking"],
+              name: "Nortigo",
               publisher: { "@id": SITE_URL + "/#organization" },
               potentialAction: {
                 "@type": "SearchAction",
